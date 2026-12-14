@@ -2,12 +2,16 @@ package com.java;
 
 public class Paru {
 
-    public static void method() {
+    public void method() {
         System.out.println("Sucessful");
     }
+
+    public void method1(){
+        System.out.printl("Passed");
 
     public static void main(String[] args) {
         Paru name = new Paru();
         name.method();
+        name.method1();
     }
 }
